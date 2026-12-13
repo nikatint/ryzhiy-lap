@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Рыжий Лап — Зоосалон и груминг в Павловском Посаде</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header-inner">
+            <div class="logo">Рыжий <span>Лап</span></div>
+            <nav class="nav">
+                <a href="#services">Услуги и цены</a>
+                <a href="#care">Бережный уход</a>
+                <a href="#contacts">Адрес</a>
+            </nav>
+            <a href="#booking" class="btn-amber">Записать питомца</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="badge">Павловский Посад • ул. Каляева, 1</div>
+                <h1>Бережный груминг для собак и кошек без стресса и наркоза</h1>
+                <p>Комплексная стрижка, вычёсывание колтунов, экспресс-линька и спа-уход за шерстью. Работаем с любовью
+                    и терпением к каждому хвостику.</p>
+                <div class="hero-actions">
+                    <a href="#booking" class="btn-amber-lg">Записаться на груминг</a>
+                    <span class="note">Подстригание когтей — в подарок к комплексу</span>
+                </div>
+            </div>
+            <div class="hero-card">
+                <div class="card-tag">Забота и безопасность</div>
+                <h3>Почему питомцы к нам возвращаются</h3>
+                <ul class="perks">
+                    <li>🐾 Никакой седации и грубой фиксации — только ласка и похвала</li>
+                    <li>🐾 Профессиональная гипоаллергенная косметика</li>
+                    <li>🐾 Стерилизация инструмента и кварцевание после каждого гостя</li>
+                    <li>🐾 Фото и видео процесса для спокойствия хозяина</li>
+                </ul>
+                <a href="#services" class="link-more">Смотреть прайс-лист →</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="section">
+        <div class="container">
+            <div class="section-head">
+                <h2>Популярные услуги зоосалона</h2>
+                <p>Точная стоимость зависит от породы, веса и состояния шерсти питомца</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-top">
+                        <h3>Комплексный груминг собак</h3>
+                        <span class="price">от 1 800 ₽</span>
+                    </div>
+                    <p>Купание в 3 этапа, сушка, модельная или гигиеническая стрижка, чистка ушей и стрижка когтей.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-top">
+                        <h3>Экспресс-линька</h3>
+                        <span class="price">от 1 500 ₽</span>
+                    </div>
+                    <p>Глубокое вычёсывание отмершего подшёрстка со специальной маской — до 90% меньше шерсти дома.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-top">
+                        <h3>Уход за кошками</h3>
+                        <span class="price">от 1 700 ₽</span>
+                    </div>
+                    <p>Бережное вычёсывание, экспресс-линька, купание или стрижка без наркоза в спокойной обстановке.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-top">
+                        <h3>Гигиена щенков</h3>
+                        <span class="price">от 1 000 ₽</span>
+                    </div>
+                    <p>Мягкое приучение малыша к фену, расчёске и процедурам с первых месяцев жизни.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="care" class="section bg-warm">
+        <div class="container steps-grid">
+            <div class="step-box">
+                <span class="step-num">01</span>
+                <h4>Знакомство</h4>
+                <p>Даём питомцу освоиться в салоне, обнюхать стол и познакомиться с мастером без спешки.</p>
+            </div>
+            <div class="step-box">
+                <span class="step-num">02</span>
+                <h4>Подбор косметики</h4>
+                <p>Используем шампуни и бальзамы строго под тип шерсти и чувствительность кожи вашего любимца.</p>
+            </div>
+            <div class="step-box">
+                <span class="step-num">03</span>
+                <h4>Довольный результат</h4>
+                <p>Отдаём чистого, пушистого и счастливого питомца, а вам даём советы по домашнему уходу.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="section">
+        <div class="container booking-banner">
+            <div class="booking-text">
+                <h2>Запишите хвостика на удобное время</h2>
+                <p>Укажите породу питомца и желаемую услугу — мы сориентируем по точной цене и подберём ближайшее
+                    окошко.</p>
+                <div class="contacts-list" id="contacts">
+                    <div><strong>Адрес:</strong> г. Павловский Посад, ул. Каляева, 1 (павильон 8)</div>
+                    <div><strong>ВКонтакте:</strong> https://vk.com</div>
+                </div>
+            </div>
+
+            <form class="booking-form"
+                onsubmit="event.preventDefault(); alert('Спасибо! Это демонстрационная форма черновика. После утверждения сайта заявки будут приходить вам в Telegram.');">
+                <input type="text" placeholder="Ваше имя" required>
+                <input type="text" placeholder="Порода питомца (например, шпиц / мейн-кун)" required>
+                <input type="tel" placeholder="Телефон или Telegram для связи" required>
+                <button type="submit" class="btn-amber-lg full">Узнать цену и записаться</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <span>Зоосалон «Рыжий Лап» • Павловский Посад</span>
+            <span>С любовью к каждому питомцу</span>
+        </div>
+    </footer>
+
+</body>
+
+</html>
